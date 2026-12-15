@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrustPin Maven repository</title>
+<meta name="description" content="Maven repository of the TrustPin Kotlin SDK for Android: how to add it to Gradle or Maven, and the published artifacts.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1d1d1f;
+    --muted: #5f6368;
+    --border: #e3e5e8;
+    --code-bg: #f5f6f8;
+    --accent: #1a5fd0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417;
+      --fg: #e8eaed;
+      --muted: #9aa0a6;
+      --border: #2b2f35;
+      --code-bg: #1b1e23;
+      --accent: #7aa7ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 1.9rem; margin: 0 0 8px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 12px; padding-top: 8px; border-top: 1px solid var(--border); }
+  h3 { font-size: 1rem; margin: 24px 0 8px; }
+  p { margin: 0 0 12px; }
+  .lead { color: var(--muted); font-size: 1.05rem; }
+  a { color: var(--accent); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+  .block { position: relative; margin: 0 0 16px; }
+  pre {
+    margin: 0;
+    padding: 14px 16px;
+    overflow-x: auto;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    line-height: 1.45;
+  }
+  .copy {
+    position: absolute; top: 8px; right: 8px;
+    padding: 4px 10px;
+    font: inherit; font-size: 0.8rem;
+    color: var(--muted);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .copy:hover { color: var(--fg); }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 12px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+  td.versions { font-variant-numeric: tabular-nums; }
+  .note { color: var(--muted); font-size: 0.92rem; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>TrustPin Maven repository</h1>
+  <p class="lead">The TrustPin Kotlin SDK for Android, from version 9.0.0. Versions up to 8.0.0 are on Maven Central.</p>
+
+  <h2>1. Add the repository</h2>
+  <h3>Gradle, Kotlin DSL (<code>settings.gradle.kts</code>)</h3>
+  <div class="block"><pre><code>dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven("https://maven.trustpin.cloud") {
+            content { includeGroup("cloud.trustpin") }
+        }
+    }
+}</code></pre></div>
+
+  <h3>Gradle, Groovy (<code>settings.gradle</code>)</h3>
+  <div class="block"><pre><code>dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven {
+            url 'https://maven.trustpin.cloud'
+            content { includeGroup 'cloud.trustpin' }
+        }
+    }
+}</code></pre></div>
+  <p class="note">A project that declares its repositories in <code>build.gradle</code> (<code>allprojects { repositories { ... } }</code>) adds the same entry there. The Flutter and React Native packages add the repository for you.</p>
+
+  <h3>Maven (<code>pom.xml</code>)</h3>
+  <div class="block"><pre><code>&lt;repositories&gt;
+    &lt;repository&gt;
+        &lt;id&gt;trustpin&lt;/id&gt;
+        &lt;url&gt;https://maven.trustpin.cloud&lt;/url&gt;
+    &lt;/repository&gt;
+&lt;/repositories&gt;</code></pre></div>
+
+  <h2>2. Add the dependencies</h2>
+  <p>Keep every TrustPin artifact on the same version.</p>
+  <div class="block"><pre><code id="deps">dependencies {
+    implementation("cloud.trustpin:kotlin-sdk:<span class="v">9.0.0</span>")
+    // Optional
+    implementation("cloud.trustpin:kotlin-attest:<span class="v">9.0.0</span>")    // attestation
+    implementation("cloud.trustpin:trustpin-okhttp:<span class="v">9.0.0</span>")  // OkHttp, Retrofit
+    implementation("cloud.trustpin:trustpin-ktor:<span class="v">9.0.0</span>")    // Ktor (OkHttp)
+}</code></pre></div>
+
+  <h2>Artifacts</h2>
+  <table>
+    <thead>
+      <tr><th>Artifact</th><th>Contents</th><th>Versions</th></tr>
+    </thead>
+    <tbody>
+      <tr data-artifact="kotlin-sdk">
+        <td><code>cloud.trustpin:kotlin-sdk</code></td>
+        <td>Certificate pinning SDK (Android AAR)</td>
+        <td class="versions">9.0.0</td>
+      </tr>
+      <tr data-artifact="kotlin-attest">
+        <td><code>cloud.trustpin:kotlin-attest</code></td>
+        <td>App attestation (Android AAR)</td>
+        <td class="versions">9.0.0</td>
+      </tr>
+      <tr data-artifact="trustpin-okhttp">
+        <td><code>cloud.trustpin:trustpin-okhttp</code></td>
+        <td>OkHttp and Retrofit adapter</td>
+        <td class="versions">9.0.0</td>
+      </tr>
+      <tr data-artifact="trustpin-ktor">
+        <td><code>cloud.trustpin:trustpin-ktor</code></td>
+        <td>Ktor adapter (OkHttp engine)</td>
+        <td class="versions">9.0.0</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="note">Every file has a GPG signature (<code>.asc</code>) and checksums. A published version never changes.</p>
+
+  <footer>
+    <p>Documentation: <a href="https://docs.trustpin.cloud/sdk/kotlin">docs.trustpin.cloud/sdk/kotlin</a> · API reference: <a href="https://trustpin-cloud.github.io/kotlin.sdk/">trustpin-cloud.github.io/kotlin.sdk</a> · <a href="https://trustpin.cloud">trustpin.cloud</a></p>
+  </footer>
+</main>
+<script>
+  // Copy buttons on the code blocks.
+  for (const block of document.querySelectorAll('.block')) {
+    const button = document.createElement('button');
+    button.className = 'copy';
+    button.type = 'button';
+    button.textContent = 'Copy';
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(block.querySelector('pre').innerText);
+        button.textContent = 'Copied';
+      } catch {
+        button.textContent = 'Select and copy';
+      }
+      setTimeout(() => { button.textContent = 'Copy'; }, 1500);
+    });
+    block.appendChild(button);
+  }
+
+  // The versions come from each artifact's maven-metadata.xml, so the page
+  // stays current without changes. The static text above is the fallback.
+  const isPrerelease = v => /alpha|beta|rc/i.test(v);
+  async function versionsOf(artifact) {
+    const response = await fetch(`cloud/trustpin/${artifact}/maven-metadata.xml`, { cache: 'no-cache' });
+    if (!response.ok) return [];
+    const xml = new DOMParser().parseFromString(await response.text(), 'application/xml');
+    return [...xml.querySelectorAll('versioning > versions > version')].map(node => node.textContent.trim());
+  }
+  (async () => {
+    let sdkRelease = null;
+    for (const row of document.querySelectorAll('tr[data-artifact]')) {
+      try {
+        const versions = await versionsOf(row.dataset.artifact);
+        if (versions.length === 0) continue;
+        const newestFirst = versions.slice().reverse();
+        row.querySelector('.versions').textContent = newestFirst.join(', ');
+        if (row.dataset.artifact === 'kotlin-sdk') {
+          sdkRelease = newestFirst.find(v => !isPrerelease(v)) || newestFirst[0];
+        }
+      } catch {
+        // Keep the static text.
+      }
+    }
+    if (sdkRelease) {
+      for (const span of document.querySelectorAll('#deps .v')) span.textContent = sdkRelease;
+    }
+  })();
+</script>
+</body>
+</html>
