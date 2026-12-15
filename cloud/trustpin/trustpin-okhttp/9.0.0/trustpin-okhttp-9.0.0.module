@@ -1,0 +1,119 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.trustpin",
+    "module": "trustpin-okhttp",
+    "version": "9.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "trustpin-okhttp-9.0.0.jar",
+          "url": "trustpin-okhttp-9.0.0.jar",
+          "size": 15214,
+          "sha512": "2b6a52a8680a03f517d944fd9ecc2e9623bfe5d5e0d526b619f0a0eed76fc70a22eea3e4abe8f7ec2fd2174a32aa14c53c7b7ca2793ff683eb2bc7aed4b46dcc",
+          "sha256": "4057f8f22b4c876708c9c1aff78f4e6434d35934d06e3e8c75546779336c1c58",
+          "sha1": "1a3a344121daa9a017920855f8e1a9646031d5e5",
+          "md5": "381e1670bc8cb9249ad8302bebfd0f09"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8"
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "trustpin-okhttp-9.0.0.jar",
+          "url": "trustpin-okhttp-9.0.0.jar",
+          "size": 15214,
+          "sha512": "2b6a52a8680a03f517d944fd9ecc2e9623bfe5d5e0d526b619f0a0eed76fc70a22eea3e4abe8f7ec2fd2174a32aa14c53c7b7ca2793ff683eb2bc7aed4b46dcc",
+          "sha256": "4057f8f22b4c876708c9c1aff78f4e6434d35934d06e3e8c75546779336c1c58",
+          "sha1": "1a3a344121daa9a017920855f8e1a9646031d5e5",
+          "md5": "381e1670bc8cb9249ad8302bebfd0f09"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "trustpin-okhttp-9.0.0-sources.jar",
+          "url": "trustpin-okhttp-9.0.0-sources.jar",
+          "size": 6760,
+          "sha512": "7ca312745bd5b3e32cf9b16f04fe0712c79dc11bc91398bca6a1983e41c6c9df6650f0364e44162b6362a7f2a8610805b8a75e65ec7a80ffb756a18c98f213ca",
+          "sha256": "9172326d9756d5db12a50ba08ccc90f22bb42951f2934bf31af33db2a1cf65be",
+          "sha1": "daa91f68657c6ead2970ba758c0d3e4e2d6a2580",
+          "md5": "7c21cbb8195cb934eb3b90f0a0486e35"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "trustpin-okhttp-9.0.0-javadoc.jar",
+          "url": "trustpin-okhttp-9.0.0-javadoc.jar",
+          "size": 261,
+          "sha512": "c4713387d764cd14955f3fb815eab206717a81ea4db18489a6daa64217f964e6078ddebb94268f2d9d616d51aae29185e771c9aa4ea84252192058d99e4de625",
+          "sha256": "ffe8f807d4b25e4589def4cde028c7caedc882fd3c233ed8ffc0d29a50b2fae5",
+          "sha1": "91c3c2d1456b3be6140d8ebc63f41a185efd4724",
+          "md5": "38042b4fbf88b66b71c7ffb833bf4bf2"
+        }
+      ]
+    }
+  ]
+}
