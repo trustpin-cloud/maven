@@ -1,0 +1,104 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.trustpin",
+    "module": "kotlin-attest",
+    "version": "9.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlin-attest-9.1.0.aar",
+          "url": "kotlin-attest-9.1.0.aar",
+          "size": 277329,
+          "sha512": "b3f08e662f700827d5ee8f57f3b599b7e5fd63ca082df8925fa654b468d6328ba1ee193f675c3cd313388685a87c83d1859efecb05c41c1a96b40bad4387f7b2",
+          "sha256": "184f1315f320a2afca9707926c609024e4e818e02e16763428329711db1de254",
+          "sha1": "c76c118ed36bc39f8d44f7bc0237b7a94bdfcf3d",
+          "md5": "076f983db85374533f90274939f45471"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.trustpin",
+          "module": "kotlin-sdk",
+          "version": {
+            "requires": "9.1.0"
+          }
+        },
+        {
+          "group": "com.google.android.play",
+          "module": "integrity",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlin-attest-9.1.0.aar",
+          "url": "kotlin-attest-9.1.0.aar",
+          "size": 277329,
+          "sha512": "b3f08e662f700827d5ee8f57f3b599b7e5fd63ca082df8925fa654b468d6328ba1ee193f675c3cd313388685a87c83d1859efecb05c41c1a96b40bad4387f7b2",
+          "sha256": "184f1315f320a2afca9707926c609024e4e818e02e16763428329711db1de254",
+          "sha1": "c76c118ed36bc39f8d44f7bc0237b7a94bdfcf3d",
+          "md5": "076f983db85374533f90274939f45471"
+        }
+      ]
+    }
+  ]
+}

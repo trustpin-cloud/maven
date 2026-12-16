@@ -1,0 +1,135 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.trustpin",
+    "module": "trustpin-ktor",
+    "version": "9.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.trustpin",
+          "module": "trustpin-okhttp",
+          "version": {
+            "requires": "9.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "trustpin-ktor-9.1.0.jar",
+          "url": "trustpin-ktor-9.1.0.jar",
+          "size": 2734,
+          "sha512": "6a98533cb96a3bad8d2ca93f3c3011e25932770fe55b9873a202d5f879499a1cda4e6c3783ae9d9d4c817fe0807019c2d333d58d59fdb7f5de2ec8e679b7fc27",
+          "sha256": "b0092df32653007043e852af4cd5798d41a4986b0143f61e49fe96ed04570ea8",
+          "sha1": "b26d9d6765262b11b5cf9d678eda84e388c174ab",
+          "md5": "b6f247e10cb3828601a554b9cfa5727a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib"
+        },
+        {
+          "group": "cloud.trustpin",
+          "module": "trustpin-okhttp",
+          "version": {
+            "requires": "9.1.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "trustpin-ktor-9.1.0.jar",
+          "url": "trustpin-ktor-9.1.0.jar",
+          "size": 2734,
+          "sha512": "6a98533cb96a3bad8d2ca93f3c3011e25932770fe55b9873a202d5f879499a1cda4e6c3783ae9d9d4c817fe0807019c2d333d58d59fdb7f5de2ec8e679b7fc27",
+          "sha256": "b0092df32653007043e852af4cd5798d41a4986b0143f61e49fe96ed04570ea8",
+          "sha1": "b26d9d6765262b11b5cf9d678eda84e388c174ab",
+          "md5": "b6f247e10cb3828601a554b9cfa5727a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "trustpin-ktor-9.1.0-sources.jar",
+          "url": "trustpin-ktor-9.1.0-sources.jar",
+          "size": 2572,
+          "sha512": "f5cdf2b20c96f3f71fb97875a239ea4f9e101519312a1a9b178f98e5ae9db1e75c49fde66071a9c4a68fb33479a88b13e029153b543bc2102860f97bfd5b4046",
+          "sha256": "627c0ef4438b079955e35206afe8930dadaa7608a6d408f47c78126342f40888",
+          "sha1": "d9c14fa5c429664a31b1390d0c06af1db7732e70",
+          "md5": "eb898915a2d4fdd9b15daa091aa2fae6"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "trustpin-ktor-9.1.0-javadoc.jar",
+          "url": "trustpin-ktor-9.1.0-javadoc.jar",
+          "size": 261,
+          "sha512": "d818d7e24b621648d95e8d590beafbd29b7dc8b47c907621917853e3b2f178f87a18f1161e5607a99681031464b94f0da74af940dd370f743a0ac53528022d1c",
+          "sha256": "4984b2fb8a49f44661cbe59ccc8b00006e26f7303243812a8d646ed885d04d14",
+          "sha1": "5deb29932ce2c46f5ded46397e2700e9e56e2091",
+          "md5": "b3dc9f7e62a9552db9a018c9ae6addf0"
+        }
+      ]
+    }
+  ]
+}
